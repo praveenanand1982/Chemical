@@ -1,0 +1,133 @@
+{
+  "categories": [
+    {
+      "slug": "laboratory-chemicals",
+      "productCount": 1200,
+      "translations": {
+        "en": {
+          "name": "Laboratory Chemicals",
+          "description": "High-purity reagents, buffers, and analytical standards for lab operations."
+        },
+        "hi": {
+          "name": "प्रयोगशाला रसायन",
+          "description": "उच्च शुद्धता वाले अभिकर्मक, बफर और विश्लेषणात्मक मानक।"
+        }
+      }
+    },
+    {
+      "slug": "aas-standard-solutions",
+      "productCount": 240,
+      "translations": {
+        "en": {
+          "name": "AAS Standard Solutions",
+          "description": "Certified reference standards for atomic absorption spectroscopy."
+        },
+        "hi": {
+          "name": "AAS मानक समाधान",
+          "description": "एटॉमिक एब्ज़ॉर्प्शन स्पेक्ट्रोस्कोपी के लिए प्रमाणित मानक।"
+        }
+      }
+    },
+    {
+      "slug": "biochemical-reagents",
+      "productCount": 680,
+      "translations": {
+        "en": {
+          "name": "Biochemical Reagents",
+          "description": "Enzymes, substrates, and buffers tailored for diagnostic workflows."
+        },
+        "hi": {
+          "name": "बायोकेमिकल अभिकर्मक",
+          "description": "नैदानिक वर्कफ़्लो के लिए एंज़ाइम, सब्सट्रेट और बफर।"
+        }
+      }
+    }
+  ],
+  "products": [
+    {
+      "sku": "A200H",
+      "categorySlug": "aas-standard-solutions",
+      "casNo": "7429-90-5",
+      "formula": "Al",
+      "molecularWeight": "26.98",
+      "grade": "AR",
+      "packaging": "500 mL",
+      "translations": {
+        "en": {
+          "name": "Aluminium AAS Standard Solution 1000 mg/L",
+          "description": "Traceable to NIST with diluted HCl matrix.",
+          "usage": "Recommended for calibration and QC checks in AAS workflows."
+        },
+        "hi": {
+          "name": "एल्यूमिनियम AAS मानक समाधान 1000 mg/L",
+          "description": "NIST अनुरेखणीय, डाइल्यूटेड HCl मैट्रिक्स।",
+          "usage": "AAS कैलिब्रेशन और QC जांच के लिए अनुशंसित।"
+        }
+      },
+      "documents": [
+        {
+          "label": "MSDS",
+          "url": "/assets/docs/sample-msds.pdf"
+        },
+        {
+          "label": "COA",
+          "url": "/assets/docs/sample-coa.pdf"
+        }
+      ]
+    },
+    {
+      "sku": "LAB-102",
+      "categorySlug": "laboratory-chemicals",
+      "casNo": "64-17-5",
+      "formula": "C2H6O",
+      "molecularWeight": "46.07",
+      "grade": "HPLC",
+      "packaging": "1 L",
+      "translations": {
+        "en": {
+          "name": "Ethanol HPLC Grade",
+          "description": "High-purity solvent for analytical separations.",
+          "usage": "Used as mobile phase component and cleaning solvent."
+        },
+        "hi": {
+          "name": "इथेनॉल HPLC ग्रेड",
+          "description": "विश्लेषणात्मक पृथक्करण के लिए उच्च शुद्धता वाला सॉल्वेंट।",
+          "usage": "मोबाइल फेज़ और सफाई सॉल्वेंट के रूप में उपयोग।"
+        }
+      },
+      "documents": [
+        {
+          "label": "MSDS",
+          "url": "/assets/docs/sample-msds.pdf"
+        }
+      ]
+    },
+    {
+      "sku": "BIO-450",
+      "categorySlug": "biochemical-reagents",
+      "casNo": "9001-62-1",
+      "formula": "Enzyme",
+      "molecularWeight": "~90 kDa",
+      "grade": "Diagnostic",
+      "packaging": "50 mL",
+      "translations": {
+        "en": {
+          "name": "Glucose Oxidase Reagent",
+          "description": "Stabilized enzyme preparation for glucose assays.",
+          "usage": "Used in colorimetric glucose detection kits."
+        },
+        "hi": {
+          "name": "ग्लूकोज़ ऑक्सिडेज़ अभिकर्मक",
+          "description": "ग्लूकोज़ परीक्षण के लिए स्थिर एंज़ाइम तैयारी।",
+          "usage": "कलरिमेट्रिक ग्लूकोज़ डिटेक्शन किट में उपयोग।"
+        }
+      },
+      "documents": [
+        {
+          "label": "Datasheet",
+          "url": "/assets/docs/sample-datasheet.pdf"
+        }
+      ]
+    }
+  ]
+}

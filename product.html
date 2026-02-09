@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Details</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body data-page="product">
+    <header>
+      <nav class="nav" data-nav></nav>
+    </header>
+
+    <section>
+      <span class="tag">Product</span>
+      <h2 data-product-name></h2>
+      <p data-product-description></p>
+    </section>
+
+    <section class="detail-grid">
+      <div class="card">
+        <h3 data-specs-title>Specifications</h3>
+        <table class="table" data-spec-table></table>
+        <h3 data-documents-title>Documents</h3>
+        <ul data-document-list></ul>
+      </div>
+      <div class="card">
+        <h3>Usage Notes</h3>
+        <p data-product-usage></p>
+        <div class="notice">
+          Upload MSDS/COA in the admin panel to keep compliance documents current.
+        </div>
+        <button class="button" type="button" data-add-inquiry></button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <strong>Chemical Catalog</strong>
+          <p>Compliant documentation and inquiry workflows in one place.</p>
+        </div>
+        <div>
+          <strong>Support</strong>
+          <a href="/inquiry.html">Inquiry Cart</a>
+          <a href="/index.html#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inquiry Cart</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body data-page="inquiry">
+    <header>
+      <nav class="nav" data-nav></nav>
+    </header>
+
+    <section>
+      <h2 data-inquiry-title></h2>
+      <div class="listing" data-inquiry-list></div>
+    </section>
+
+    <section>
+      <div class="card inquiry-panel">
+        <h3>Submit Inquiry</h3>
+        <div class="input">
+          <label>Name</label>
+          <input type="text" placeholder="Enter your name" />
+        </div>
+        <div class="input">
+          <label>Email</label>
+          <input type="email" placeholder="Enter your email" />
+        </div>
+        <div class="input">
+          <label>Company</label>
+          <input type="text" placeholder="Company name" />
+        </div>
+        <div class="input">
+          <label>Message</label>
+          <textarea rows="4" placeholder="Tell us about your requirements"></textarea>
+        </div>
+        <button class="button" type="button" data-inquiry-submit></button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <strong>Chemical Catalog</strong>
+          <p>Multilingual catalog with request-for-quote workflow.</p>
+        </div>
+        <div>
+          <strong>Catalog</strong>
+          <a href="/index.html#categories">Browse Categories</a>
+          <a href="/index.html#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/app.js"></script>
+  </body>
+</html>
